@@ -1,0 +1,3 @@
+pandas>=1.3
+pyyaml>=5.1
+openpyxl>=3.0  # needed by pandas.read_excel for the RIL-seq results .xlsx
