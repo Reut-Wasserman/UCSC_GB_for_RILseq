@@ -3,7 +3,7 @@ import os
 import re
 import subprocess
 import pandas as pd
-from UCSC_GB_for_RILseq_package.utils import get_annotation
+from .utils import get_annotation
 
 
 def make_public(path):

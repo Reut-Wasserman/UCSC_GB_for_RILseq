@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "UCSC_GB_for_RILseq"
+version = "0.1.0"
+description = "Generate UCSC Genome Browser tracks from RIL-seq data."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.9"
+dependencies = [
+    "pandas>=1.3",
+    "pyyaml>=5.1",
+    "openpyxl>=3.0",
+]
+
+[project.scripts]
+ucsc-rilseq = "ucsc_gb_for_rilseq.cli:main"
+
+[tool.setuptools]
+packages = ["ucsc_gb_for_rilseq"]
