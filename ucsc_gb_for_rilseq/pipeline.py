@@ -33,8 +33,8 @@ def step_hub_files(config, delete_temp=True):
     """hub.txt, genomes.txt, description.html, trackDb.txt"""
     project_dir = create_hub_directories(config["base_path"], config["project"])
     write_hub_files(config)
-    print_track_DB_file(project_dir, config["experiments"], config["replicates"], config["link"], True,
-                        config.get("experiment_names"))
+    print_track_DB_file(project_dir, config["experiments"], config["replicates"], os.path.join(config["link"], config["project"], config["project"]),
+                        True, config.get("experiment_names"))
 
 
 def step_genes(config, delete_temp=True):
@@ -75,3 +75,4 @@ def build_hub(config, delete_temp=True):
     step_chimeras(config, delete_temp)
     step_chimeras_fragments(config, delete_temp)
     step_fragments(config, delete_temp)
+    print("Done. The link to your hub.txt is: ", os.path.join(config["link"], config["project"], config["project"], "hub.txt"))
